@@ -7,13 +7,15 @@
   <test thread-count="5" name="SmokeTests(failed)">
     <parameter name="browser" value="chrome"/>
     <classes>
-      <class name="com.myproject.tests.ApiListPageUITest">
+      <class name="com.myproject.tests.ContactUsPageFunctionalTest">
         <methods>
-          <include name="tc_14_api_endpoints_listed"/>
-          <include name="afterClass"/>
-          <include name="beforeClass"/>
+          <include name="testCase03_submitWithEmptyName"/>
+          <include name="setUp"/>
+          <include name="setUpPages"/>
+          <include name="testCase04_submitWithEmptyMessage"/>
+          <include name="tearDown"/>
         </methods>
-      </class> <!-- com.myproject.tests.ApiListPageUITest -->
+      </class> <!-- com.myproject.tests.ContactUsPageFunctionalTest -->
     </classes>
   </test> <!-- SmokeTests(failed) -->
 </suite> <!-- Failed suite [AutomationExercise Suite] -->
